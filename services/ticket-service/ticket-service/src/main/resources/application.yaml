@@ -1,3 +1,16 @@
 spring:
   application:
     name: ticket-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/tickets
+    username: app
+    password: app
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
